@@ -12,7 +12,7 @@ Topics:
 - Classification
 - Decision trees and ensemble models
 - Clustering and dimensionality reduction
-- Convolutional and recurrent neural networks
+- Convolutional neural networks and GANs
 
 Variant: **25**
 
@@ -82,9 +82,15 @@ Variant: **25**
 
 ### Lab 08 — Convolutional Neural Networks
 
-*In progress.*
+**Goal:** build and train a CNN on CIFAR-10 (Keras), evaluate the model, visualize filters, and compare AdamW and AMSGrad optimizers against Adam
 
-### Lab 09 — Recurrent Neural Networks
+**Dataset:** keras.datasets.cifar10
 
-*In progress.*
+---
+
+### Lab 09 — Generative Adversarial Networks
+
+**Goal:** train a DCGAN on MNIST, explore the generator and discriminator architecture, and evaluate the quality of generated images using the FID metric
+
+**Dataset:** keras.datasets.mnist
 
